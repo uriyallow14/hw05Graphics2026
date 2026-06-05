@@ -12,8 +12,8 @@
 
 ## Group Members
 **MANDATORY: Add the full names of all group members here:**
-- [Member 1 Full Name]
-- [Member 2 Full Name]
+- [Uri Yallow]
+- [Asked in Whatsapp group for available partner, did not found one]
 
 ## Technical Details
 - Run the server with: `node index.js`
