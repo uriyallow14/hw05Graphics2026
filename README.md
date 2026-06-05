@@ -18,3 +18,11 @@
 ## Technical Details
 - Run the server with: `node index.js`
 - Access at http://localhost:8000 in your web browser
+
+## Screenshots
+Here are the visual deliverables for HW05 under 'screenshots/' folder. Demonstrating the required 3D geometries, materials, UI, and camera controls:
+
+1. **overall.png** — Full lane, pins, and UI framework
+2. **pins.png** — Close-up of 10-pin triangular formation with red stripes
+3. **ball.png** — Bowling ball with finger holes on the approach area
+4. **camera.png** — Alternate camera angle demonstrating orbit controls
